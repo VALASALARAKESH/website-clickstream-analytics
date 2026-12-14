@@ -1,0 +1,1292 @@
+{
+  "tables": [
+    {
+      "id": "t-dim-date",
+      "name": "dim_date",
+      "fields": [
+        {
+          "id": "f-dd-key",
+          "name": "date_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dd-full",
+          "name": "full_date",
+          "type": "DATE",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": true
+        },
+        {
+          "id": "f-dd-dow",
+          "name": "day_of_week",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dd-month",
+          "name": "month",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dd-qtr",
+          "name": "quarter",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dd-year",
+          "name": "year",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dd-weekend",
+          "name": "is_weekend",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-dim-page",
+      "name": "dim_page",
+      "fields": [
+        {
+          "id": "f-dp-key",
+          "name": "page_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dp-url",
+          "name": "page_url",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dp-type",
+          "name": "page_type",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dp-section",
+          "name": "site_section",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dp-title",
+          "name": "page_title",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-dim-traffic",
+      "name": "dim_traffic_source",
+      "fields": [
+        {
+          "id": "f-dts-key",
+          "name": "traffic_source_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dts-source",
+          "name": "traffic_source",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dts-medium",
+          "name": "medium",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dts-campaign",
+          "name": "utm_campaign",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "f-dts-channel",
+          "name": "channel_group",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-dim-user",
+      "name": "dim_user",
+      "fields": [
+        {
+          "id": "f-du-key",
+          "name": "user_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-du-id",
+          "name": "user_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-du-cohort",
+          "name": "user_cohort",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-du-signup",
+          "name": "signup_date",
+          "type": "DATE",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "f-du-country",
+          "name": "country",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-du-type",
+          "name": "user_type",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-dim-device",
+      "name": "dim_device",
+      "fields": [
+        {
+          "id": "f-dv-key",
+          "name": "device_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dv-type",
+          "name": "device_type",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dv-browser",
+          "name": "browser",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-dv-os",
+          "name": "operating_system",
+          "type": "VARCHAR",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-fact-pv",
+      "name": "fact_pageviews",
+      "fields": [
+        {
+          "id": "f-fpv-key",
+          "name": "pageview_fact_key",
+          "type": "BIGINT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-date",
+          "name": "date_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-date",
+            "fieldId": "f-dd-key"
+          }
+        },
+        {
+          "id": "f-fpv-page",
+          "name": "page_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-page",
+            "fieldId": "f-dp-key"
+          }
+        },
+        {
+          "id": "f-fpv-traffic",
+          "name": "traffic_source_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-traffic",
+            "fieldId": "f-dts-key"
+          }
+        },
+        {
+          "id": "f-fpv-user",
+          "name": "user_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-user",
+            "fieldId": "f-du-key"
+          }
+        },
+        {
+          "id": "f-fpv-device",
+          "name": "device_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-device",
+            "fieldId": "f-dv-key"
+          }
+        },
+        {
+          "id": "f-fpv-pvid",
+          "name": "pageview_id",
+          "type": "BIGINT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-sid",
+          "name": "session_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-time",
+          "name": "time_on_page_seconds",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-clicks",
+          "name": "click_count",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-seq",
+          "name": "page_sequence",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-landing",
+          "name": "is_landing_page",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-exit",
+          "name": "is_exit_page",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fpv-bounce",
+          "name": "is_bounce",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "t-fact-session",
+      "name": "fact_sessions",
+      "fields": [
+        {
+          "id": "f-fse-key",
+          "name": "session_fact_key",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fse-date",
+          "name": "date_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-date",
+            "fieldId": "f-dd-key"
+          }
+        },
+        {
+          "id": "f-fse-landing",
+          "name": "landing_page_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-page",
+            "fieldId": "f-dp-key"
+          }
+        },
+        {
+          "id": "f-fse-traffic",
+          "name": "traffic_source_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-traffic",
+            "fieldId": "f-dts-key"
+          }
+        },
+        {
+          "id": "f-fse-user",
+          "name": "user_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-user",
+            "fieldId": "f-du-key"
+          }
+        },
+        {
+          "id": "f-fse-device",
+          "name": "device_key",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "t-dim-device",
+            "fieldId": "f-dv-key"
+          }
+        },
+        {
+          "id": "f-fse-sid",
+          "name": "session_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fse-pages",
+          "name": "pageview_count",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fse-dur",
+          "name": "session_duration_seconds",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fse-bounce",
+          "name": "is_bounce",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "f-fse-conv",
+          "name": "has_conversion",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "pv_date",
+      "sourceTableId": "t-fact-pv",
+      "sourceFieldId": "f-fpv-date",
+      "targetTableId": "t-dim-date",
+      "targetFieldId": "f-dd-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r2",
+      "name": "pv_page",
+      "sourceTableId": "t-fact-pv",
+      "sourceFieldId": "f-fpv-page",
+      "targetTableId": "t-dim-page",
+      "targetFieldId": "f-dp-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r3",
+      "name": "pv_traffic",
+      "sourceTableId": "t-fact-pv",
+      "sourceFieldId": "f-fpv-traffic",
+      "targetTableId": "t-dim-traffic",
+      "targetFieldId": "f-dts-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r4",
+      "name": "pv_user",
+      "sourceTableId": "t-fact-pv",
+      "sourceFieldId": "f-fpv-user",
+      "targetTableId": "t-dim-user",
+      "targetFieldId": "f-du-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r5",
+      "name": "pv_device",
+      "sourceTableId": "t-fact-pv",
+      "sourceFieldId": "f-fpv-device",
+      "targetTableId": "t-dim-device",
+      "targetFieldId": "f-dv-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r6",
+      "name": "sess_date",
+      "sourceTableId": "t-fact-session",
+      "sourceFieldId": "f-fse-date",
+      "targetTableId": "t-dim-date",
+      "targetFieldId": "f-dd-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r7",
+      "name": "sess_landing",
+      "sourceTableId": "t-fact-session",
+      "sourceFieldId": "f-fse-landing",
+      "targetTableId": "t-dim-page",
+      "targetFieldId": "f-dp-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r8",
+      "name": "sess_traffic",
+      "sourceTableId": "t-fact-session",
+      "sourceFieldId": "f-fse-traffic",
+      "targetTableId": "t-dim-traffic",
+      "targetFieldId": "f-dts-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r9",
+      "name": "sess_user",
+      "sourceTableId": "t-fact-session",
+      "sourceFieldId": "f-fse-user",
+      "targetTableId": "t-dim-user",
+      "targetFieldId": "f-du-key",
+      "type": "many-to-one"
+    },
+    {
+      "id": "r10",
+      "name": "sess_device",
+      "sourceTableId": "t-fact-session",
+      "sourceFieldId": "f-fse-device",
+      "targetTableId": "t-dim-device",
+      "targetFieldId": "f-dv-key",
+      "type": "many-to-one"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t-dim-date",
+      "type": "tableNode",
+      "position": {
+        "x": 380,
+        "y": 0
+      },
+      "data": {
+        "table": {
+          "id": "t-dim-date",
+          "name": "dim_date",
+          "fields": [
+            {
+              "id": "f-dd-key",
+              "name": "date_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dd-full",
+              "name": "full_date",
+              "type": "DATE",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": true
+            },
+            {
+              "id": "f-dd-dow",
+              "name": "day_of_week",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dd-month",
+              "name": "month",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dd-qtr",
+              "name": "quarter",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dd-year",
+              "name": "year",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dd-weekend",
+              "name": "is_weekend",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 320
+    },
+    {
+      "id": "t-dim-page",
+      "type": "tableNode",
+      "position": {
+        "x": 380,
+        "y": 339
+      },
+      "data": {
+        "table": {
+          "id": "t-dim-page",
+          "name": "dim_page",
+          "fields": [
+            {
+              "id": "f-dp-key",
+              "name": "page_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dp-url",
+              "name": "page_url",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dp-type",
+              "name": "page_type",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dp-section",
+              "name": "site_section",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dp-title",
+              "name": "page_title",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 249
+    },
+    {
+      "id": "t-dim-traffic",
+      "type": "tableNode",
+      "position": {
+        "x": 380,
+        "y": 717
+      },
+      "data": {
+        "table": {
+          "id": "t-dim-traffic",
+          "name": "dim_traffic_source",
+          "fields": [
+            {
+              "id": "f-dts-key",
+              "name": "traffic_source_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dts-source",
+              "name": "traffic_source",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dts-medium",
+              "name": "medium",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dts-campaign",
+              "name": "utm_campaign",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "f-dts-channel",
+              "name": "channel_group",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 249
+    },
+    {
+      "id": "t-dim-user",
+      "type": "tableNode",
+      "position": {
+        "x": 380,
+        "y": 1102
+      },
+      "data": {
+        "table": {
+          "id": "t-dim-user",
+          "name": "dim_user",
+          "fields": [
+            {
+              "id": "f-du-key",
+              "name": "user_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-du-id",
+              "name": "user_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-du-cohort",
+              "name": "user_cohort",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-du-signup",
+              "name": "signup_date",
+              "type": "DATE",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "f-du-country",
+              "name": "country",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-du-type",
+              "name": "user_type",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 284
+    },
+    {
+      "id": "t-dim-device",
+      "type": "tableNode",
+      "position": {
+        "x": 380,
+        "y": 1427
+      },
+      "data": {
+        "table": {
+          "id": "t-dim-device",
+          "name": "dim_device",
+          "fields": [
+            {
+              "id": "f-dv-key",
+              "name": "device_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dv-type",
+              "name": "device_type",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dv-browser",
+              "name": "browser",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-dv-os",
+              "name": "operating_system",
+              "type": "VARCHAR",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 214
+    },
+    {
+      "id": "t-fact-pv",
+      "type": "tableNode",
+      "position": {
+        "x": 0,
+        "y": 360
+      },
+      "data": {
+        "table": {
+          "id": "t-fact-pv",
+          "name": "fact_pageviews",
+          "fields": [
+            {
+              "id": "f-fpv-key",
+              "name": "pageview_fact_key",
+              "type": "BIGINT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-date",
+              "name": "date_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-date",
+                "fieldId": "f-dd-key"
+              }
+            },
+            {
+              "id": "f-fpv-page",
+              "name": "page_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-page",
+                "fieldId": "f-dp-key"
+              }
+            },
+            {
+              "id": "f-fpv-traffic",
+              "name": "traffic_source_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-traffic",
+                "fieldId": "f-dts-key"
+              }
+            },
+            {
+              "id": "f-fpv-user",
+              "name": "user_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-user",
+                "fieldId": "f-du-key"
+              }
+            },
+            {
+              "id": "f-fpv-device",
+              "name": "device_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-device",
+                "fieldId": "f-dv-key"
+              }
+            },
+            {
+              "id": "f-fpv-pvid",
+              "name": "pageview_id",
+              "type": "BIGINT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-sid",
+              "name": "session_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-time",
+              "name": "time_on_page_seconds",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-clicks",
+              "name": "click_count",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-seq",
+              "name": "page_sequence",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-landing",
+              "name": "is_landing_page",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-exit",
+              "name": "is_exit_page",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fpv-bounce",
+              "name": "is_bounce",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 567
+    },
+    {
+      "id": "t-fact-session",
+      "type": "tableNode",
+      "position": {
+        "x": 0,
+        "y": 892
+      },
+      "data": {
+        "table": {
+          "id": "t-fact-session",
+          "name": "fact_sessions",
+          "fields": [
+            {
+              "id": "f-fse-key",
+              "name": "session_fact_key",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fse-date",
+              "name": "date_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-date",
+                "fieldId": "f-dd-key"
+              }
+            },
+            {
+              "id": "f-fse-landing",
+              "name": "landing_page_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-page",
+                "fieldId": "f-dp-key"
+              }
+            },
+            {
+              "id": "f-fse-traffic",
+              "name": "traffic_source_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-traffic",
+                "fieldId": "f-dts-key"
+              }
+            },
+            {
+              "id": "f-fse-user",
+              "name": "user_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-user",
+                "fieldId": "f-du-key"
+              }
+            },
+            {
+              "id": "f-fse-device",
+              "name": "device_key",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "t-dim-device",
+                "fieldId": "f-dv-key"
+              }
+            },
+            {
+              "id": "f-fse-sid",
+              "name": "session_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fse-pages",
+              "name": "pageview_count",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fse-dur",
+              "name": "session_duration_seconds",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fse-bounce",
+              "name": "is_bounce",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "f-fse-conv",
+              "name": "has_conversion",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 461
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-r1",
+      "source": "t-fact-pv",
+      "target": "t-dim-date",
+      "sourceHandle": "f-fpv-date-source",
+      "targetHandle": "f-dd-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r2",
+      "source": "t-fact-pv",
+      "target": "t-dim-page",
+      "sourceHandle": "f-fpv-page-source",
+      "targetHandle": "f-dp-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r3",
+      "source": "t-fact-pv",
+      "target": "t-dim-traffic",
+      "sourceHandle": "f-fpv-traffic-source",
+      "targetHandle": "f-dts-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r4",
+      "source": "t-fact-pv",
+      "target": "t-dim-user",
+      "sourceHandle": "f-fpv-user-source",
+      "targetHandle": "f-du-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r5",
+      "source": "t-fact-pv",
+      "target": "t-dim-device",
+      "sourceHandle": "f-fpv-device-source",
+      "targetHandle": "f-dv-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r6",
+      "source": "t-fact-session",
+      "target": "t-dim-date",
+      "sourceHandle": "f-fse-date-source",
+      "targetHandle": "f-dd-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r7",
+      "source": "t-fact-session",
+      "target": "t-dim-page",
+      "sourceHandle": "f-fse-landing-source",
+      "targetHandle": "f-dp-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r8",
+      "source": "t-fact-session",
+      "target": "t-dim-traffic",
+      "sourceHandle": "f-fse-traffic-source",
+      "targetHandle": "f-dts-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r9",
+      "source": "t-fact-session",
+      "target": "t-dim-user",
+      "sourceHandle": "f-fse-user-source",
+      "targetHandle": "f-du-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    },
+    {
+      "id": "edge-r10",
+      "source": "t-fact-session",
+      "target": "t-dim-device",
+      "sourceHandle": "f-fse-device-source",
+      "targetHandle": "f-dv-key-target",
+      "type": "relationship",
+      "data": {
+        "showCardinality": true
+      }
+    }
+  ],
+  "timestamp": 1797258504332,
+  "version": "1.0"
+}

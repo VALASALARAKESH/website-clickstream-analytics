@@ -1,0 +1,234 @@
+{
+  "engine": "SQLite (original PostgreSQL-style DDL adapted by inlining foreign keys)",
+  "tables": 7,
+  "columns": 52,
+  "foreign_keys": 10,
+  "analytical_queries_passed": 10,
+  "quality_checks_passed": 10,
+  "negative_checks_passed": 2,
+  "overall": {
+    "sessions": 6,
+    "pageviews": 12,
+    "clicks": 14,
+    "bounced": 2,
+    "converted": 2,
+    "bounce_pct": 33.33,
+    "conversion_pct": 33.33,
+    "pages_per_session": 2.0
+  },
+  "query_results": [
+    [
+      {
+        "full_date": "2026-01-01",
+        "pageviews": 6,
+        "clicks": 7,
+        "avg_seconds_on_page": 48.333333333333336
+      },
+      {
+        "full_date": "2026-01-02",
+        "pageviews": 5,
+        "clicks": 6,
+        "avg_seconds_on_page": 54.0
+      },
+      {
+        "full_date": "2026-01-03",
+        "pageviews": 1,
+        "clicks": 1,
+        "avg_seconds_on_page": 60.0
+      }
+    ],
+    [
+      {
+        "traffic_source": "google",
+        "medium": "organic",
+        "sessions": 3,
+        "bounced_sessions": 1,
+        "bounce_pct": 33.33,
+        "converted_sessions": 1,
+        "conversion_pct": 33.33
+      },
+      {
+        "traffic_source": "facebook",
+        "medium": "social",
+        "sessions": 2,
+        "bounced_sessions": 0,
+        "bounce_pct": 0.0,
+        "converted_sessions": 1,
+        "conversion_pct": 50.0
+      },
+      {
+        "traffic_source": "direct",
+        "medium": "none",
+        "sessions": 1,
+        "bounced_sessions": 1,
+        "bounce_pct": 100.0,
+        "converted_sessions": 0,
+        "conversion_pct": 0.0
+      }
+    ],
+    [
+      {
+        "page_url": "/culture/books",
+        "channel_group": "Social",
+        "sessions": 2,
+        "bounce_pct": 0.0,
+        "conversion_pct": 50.0
+      },
+      {
+        "page_url": "/news/climate",
+        "channel_group": "Organic Search",
+        "sessions": 2,
+        "bounce_pct": 50.0,
+        "conversion_pct": 0.0
+      },
+      {
+        "page_url": "/",
+        "channel_group": "Direct",
+        "sessions": 1,
+        "bounce_pct": 100.0,
+        "conversion_pct": 0.0
+      },
+      {
+        "page_url": "/",
+        "channel_group": "Organic Search",
+        "sessions": 1,
+        "bounce_pct": 0.0,
+        "conversion_pct": 100.0
+      }
+    ],
+    [
+      {
+        "session_id": 101,
+        "page_sequence": 1,
+        "page_url": "/",
+        "time_on_page_seconds": 30
+      },
+      {
+        "session_id": 101,
+        "page_sequence": 2,
+        "page_url": "/news/climate",
+        "time_on_page_seconds": 100
+      },
+      {
+        "session_id": 101,
+        "page_sequence": 3,
+        "page_url": "/subscribe",
+        "time_on_page_seconds": 50
+      },
+      {
+        "session_id": 105,
+        "page_sequence": 1,
+        "page_url": "/culture/books",
+        "time_on_page_seconds": 80
+      },
+      {
+        "session_id": 105,
+        "page_sequence": 2,
+        "page_url": "/",
+        "time_on_page_seconds": 50
+      },
+      {
+        "session_id": 105,
+        "page_sequence": 3,
+        "page_url": "/subscribe",
+        "time_on_page_seconds": 80
+      }
+    ],
+    [
+      {
+        "campaign": "(none)",
+        "sessions": 4,
+        "converted_sessions": 1
+      },
+      {
+        "campaign": "winter-reading",
+        "sessions": 2,
+        "converted_sessions": 1
+      }
+    ],
+    [
+      {
+        "device_type": "desktop",
+        "browser": "Chrome",
+        "sessions": 3,
+        "avg_session_seconds": 170.0,
+        "pages_per_session": 2.6666666666666665
+      },
+      {
+        "device_type": "mobile",
+        "browser": "Safari",
+        "sessions": 3,
+        "avg_session_seconds": 36.666666666666664,
+        "pages_per_session": 1.3333333333333333
+      }
+    ],
+    [
+      {
+        "user_cohort": "2025-Q4",
+        "known_visitors": 2,
+        "converted_visitors": 2,
+        "visitor_conversion_pct": 100.0
+      },
+      {
+        "user_cohort": "2026-Q1",
+        "known_visitors": 1,
+        "converted_visitors": 0,
+        "visitor_conversion_pct": 0.0
+      }
+    ],
+    [
+      {
+        "sessions": 6,
+        "pageviews": 12,
+        "clicks": 14,
+        "bounced": 2,
+        "converted": 2,
+        "bounce_pct": 33.33,
+        "conversion_pct": 33.33,
+        "pages_per_session": 2.0
+      }
+    ],
+    [
+      {
+        "full_date": "2026-01-01",
+        "sessions": 3,
+        "session_cohort_pageviews": 6,
+        "bounced_sessions": 1,
+        "converted_sessions": 1
+      },
+      {
+        "full_date": "2026-01-02",
+        "sessions": 3,
+        "session_cohort_pageviews": 6,
+        "bounced_sessions": 1,
+        "converted_sessions": 1
+      }
+    ],
+    [
+      {
+        "page_url": "/news/climate",
+        "pageviews": 4,
+        "clicks": 4,
+        "exit_pct": 50.0
+      },
+      {
+        "page_url": "/",
+        "pageviews": 3,
+        "clicks": 2,
+        "exit_pct": 33.33
+      },
+      {
+        "page_url": "/culture/books",
+        "pageviews": 3,
+        "clicks": 5,
+        "exit_pct": 33.33
+      },
+      {
+        "page_url": "/subscribe",
+        "pageviews": 2,
+        "clicks": 3,
+        "exit_pct": 100.0
+      }
+    ]
+  ]
+}
